@@ -1,0 +1,135 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            padding: 25px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px #0000000d;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #2563eb;
+        }
+
+        h3 {
+            margin: 15px 0 10px;
+        }
+
+        button {
+            padding: 10px 16px;
+            border: none;
+            background: #2563eb;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        input, select, textarea {
+            padding: 10px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            margin: 6px 0;
+            width: 100%;
+        }
+
+        .mouse-box {
+            background: #dbeafe;
+            padding: 35px;
+            text-align: center;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 10px 0;
+            transition: 0.2s;
+        }
+
+        .keyboard-box {
+            background: #fef3c7;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .output {
+            background: #0f172a;
+            color: #4ade80;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 12px;
+            min-height: 45px;
+            overflow-wrap: anywhere;
+        }
+
+        .event-log {
+            background: #0f172a;
+            color: #4ade80;
+            padding: 15px;
+            border-radius: 8px;
+            height: 230px;
+            overflow-y: auto;
+            font-family: monospace;
+            font-size: 13px;
+        }
+
+        .event-log p {
+            margin-bottom: 8px;
+        }
+
+        .status {
+            padding: 10px;
+            background: #dcfce7;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .highlight {
+            background: #bbf7d0 !important;
+        }
+
+        .scroll-area {
+            height: 120px;
+            overflow-y: scroll;
+            border: 1px solid #cbd5e1;
+            padding: 15px;
+            background: #f8fafc;
+        }
+
+        .spacer {
+            height: 300px;
+            text-align: center;
+            padding-top: 100px;
+            color: #64748b;
+        }
