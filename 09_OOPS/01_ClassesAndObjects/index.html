@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript OOP - Objects & Classes</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>JavaScript OOP</h1>
+    <p style="text-align:center">
+        Learn Objects, Constructors and Classes interactively.
+    </p>
+
+    <!-- 1. OBJECT LITERALS -->
+
+    <div class="section">
+        <h2>1. Object Literals</h2>
+        <p>An object is a collection of related data stored in key-value pairs.</p>
+        <p><b>Syntax:</b></p>
+        <div class="card">
+            const person = { name: "John", age: 25 };
+        </div>
+        <button onclick="showObject()">Create Object</button>
+        <div class="output" id="objectOutput">
+            Click the button to create an object.
+        </div>
+    </div>
+
+
+    <!-- 2. OBJECT PROPERTIES -->
+
+    <div class="section">
+        <h2>2. Object Properties</h2>
+        <p>Properties are the variables stored inside an object. We can access, add, update and delete properties.</p>
+        
+        <div class="card">
+            person.name <br>
+            person["age"]
+        </div>
+
+        <input id="propertyName" placeholder="Property name">
+        <input id="propertyValue" placeholder="Property value">
+        <br>
+
+        <button onclick="addProperty()">Add Property</button>
+        <button onclick="updateProperty()">Update Name</button>
+        <button onclick="deleteProperty()">Delete City</button>
+
+        <div class="output" id="propertyOutput"></div>
+
+    </div>
+
+
+    <!-- 3. OBJECT METHODS -->
+
+    <div class="section">
+
+        <h2>3. Object Methods</h2>
+
+        <p>
+            A method is a function stored inside an object.
+            It defines what an object can do.
+        </p>
+
+        <div class="card">
+            const user = { <br>
+            &nbsp;&nbsp;name: "Binod", <br>
+            &nbsp;&nbsp;greet() { return "Hello " + this.name; } <br>
+            };
+        </div>
+
+        <button onclick="callMethod()">Call greet() Method</button>
+        <div class="output" id="methodOutput"></div>
+    </div>
+
+
+    <!-- 4. THIS KEYWORD -->
+    <div class="section">
+        <h2>4. this Keyword</h2>
+        <p> The <b>this</b> keyword refers to the object associated with the current method call.
+        </p>
+        <div class="card">
+            this.name
+        </div>
+        <button onclick="showThis()">Understand this</button>
+        <div class="output" id="thisOutput"></div>
+    </div>
+
+
+    <!-- 5. CONSTRUCTOR FUNCTIONS -->
+    <div class="section">
+        <h2>5. Constructor Functions</h2>
+        <p>Constructor functions are used to create multiple objects with the same structure.</p>
+
+        <div class="card">
+            function Person(name, age) { <br>
+            &nbsp;&nbsp;this.name = name; <br>
+            &nbsp;&nbsp;this.age = age; <br>
+            } <br><br>
+            const p1 = new Person("John", 25);
+        </div>
+
+        <input id="constructorName" placeholder="Enter name">
+        <input id="constructorAge" type="number" placeholder="Enter age">
+
+        <button onclick="createConstructorObject()">
+            Create Person
+        </button>
+
+        <div class="output" id="constructorOutput"></div>
+    </div>
+
+
+    <!-- 6. ES6 CLASSES -->
+
+    <div class="section">
+        <h2>6. ES6 Classes</h2>
+        <p> A class is a blueprint for creating objects. It defines properties and methods. </p>
+
+        <div class="card">
+            class Student { <br>
+            &nbsp;&nbsp;study() { <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;return "Studying..."; <br>
+            &nbsp;&nbsp;} <br>
+            }
+        </div>
+
+        <button onclick="createClassObject()">
+            Create Student Object
+        </button>
+
+        <div class="output" id="classOutput"></div>
+    </div>
+
+
+    <!-- 7. CONSTRUCTORS -->
+
+    <div class="section">
+        <h2>7. Constructors</h2>
+        <p>The constructor() method is a special class method that runs automatically when a new object is created.</p>
+
+        <div class="card">
+            class Car { <br>
+            &nbsp;&nbsp;constructor(brand) { <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;this.brand = brand; <br>
+            &nbsp;&nbsp;} <br>
+            }
+        </div>
+        <input id="carBrand" placeholder="Enter car brand">
+        <button onclick="createCar()">
+            Create Car
+        </button>
+
+        <div class="output" id="constructorClassOutput"></div>
+    </div>
+
+
+    <!-- 8. MULTIPLE OBJECTS -->
+    <div class="section">
+        <h2>8. Creating Multiple Objects</h2>
+        <p>A single class can create multiple independent objects.Each object has its own property values.</p>
+
+        <input id="studentName" placeholder="Student name">
+        <input id="studentAge" type="number" placeholder="Student age">
+
+        <button onclick="addStudent()">Add Student</button>
+        <button onclick="showStudents()">Show All Students</button>
+
+        <div class="output" id="studentsOutput">
+            No students created yet.
+        </div>
+
+    </div>
+
+
+    <!-- SUMMARY -->
+
+    <div class="section">
+        <h2>Quick Revision</h2>
+        <div class="card">
+            <p>1. Object → Collection of properties and methods.</p>
+            <p>2. Properties → Data inside an object.</p>
+            <p>3. Methods → Functions inside an object.</p>
+            <p>4. this → Refers to the current method's object.</p>
+            <p>5. Constructor Function → Creates objects.</p>
+            <p>6. Class → Blueprint for objects.</p>
+            <p>7. Constructor → Initializes class objects.</p>
+            <p>8. Multiple Objects → Multiple instances of a class.</p>
+        </div>
+    </div>
+</div>
+
+<script src="01_Object.js"></script>
+<script src="02_This.js"></script>
+<script src="03_ConstructorsAndES6Classes.js"></script>
+<script src="04_ObjectCreation.js"></script>
+
+</body>
+</html>
