@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Events Playground</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>JavaScript Events Playground</h1>
+    <p class="subtitle">
+        Learn Mouse, Keyboard, Form, Window and DOM Events interactively.
+    </p>
+
+    <!-- 1. MOUSE EVENTS -->
+    <div class="section">
+        <h2>1. Mouse Events</h2>
+        <p>Try clicking, double-clicking and moving your mouse.</p>
+        <div class="mouse-box" id="mouseBox">
+            Interact With Me!
+        </div>
+        <button id="clickBtn">Click Me</button>
+        <button id="doubleBtn">Double Click Me</button>
+        <div class="output" id="mouseOutput">
+            Mouse event results appear here.
+        </div>
+    </div>
+
+    <!-- 2. KEYBOARD EVENTS -->
+    <div class="section">
+        <h2>2. Keyboard Events</h2>
+        <p>Type something in the input field or press keyboard keys.</p>
+        <input
+            type="text"
+            id="keyboardInput"
+            placeholder="Type something here..."
+        >
+        <div class="keyboard-box">
+            <p>Key Pressed: <strong id="keyName">None</strong></p>
+            <p>Key Code: <strong id="keyCode">None</strong></p>
+            <p>Event Type: <strong id="keyEvent">None</strong></p>
+            <p>Shift Key: <strong id="shiftStatus">False</strong></p>
+            <p>Ctrl Key: <strong id="ctrlStatus">False</strong></p>
+        </div>
+    </div>
+
+
+    <!-- 3. FORM EVENTS -->
+    <div class="section">
+
+        <h2>3. Form Events</h2>
+
+        <p>Experiment with input, change, focus, blur and submit.</p>
+
+        <form id="myForm">
+
+            <label>Name:</label>
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label>Email:</label>
+            <input
+                type="email"
+                id="emailInput"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label>Select Your Course:</label>
+            <select id="courseSelect">
+                <option value="">Select Course</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="Python">Python</option>
+                <option value="React">React</option>
+            </select>
+
+            <label>Message:</label>
+            <textarea
+                id="messageInput"
+                placeholder="Write something..."
+            ></textarea>
+
+            <button type="submit">Submit Form</button>
+            <button type="reset">Reset Form</button>
+
+        </form>
+
+        <div class="output" id="formOutput">
+            Form event results appear here.
+        </div>
+
+    </div>
+
+
+    <!-- 4. WINDOW EVENTS -->
+    <div class="section">
+
+        <h2>4. Window Events</h2>
+
+        <p>Resize your browser, scroll the page, or change network status.</p>
+
+        <div class="status">
+            Window Width: <strong id="windowWidth">0</strong> px
+        </div>
+
+        <div class="status">
+            Window Height: <strong id="windowHeight">0</strong> px
+        </div>
+
+        <div class="status">
+            Scroll Position: <strong id="scrollPosition">0</strong> px
+        </div>
+
+        <div class="status">
+            Network Status: <strong id="networkStatus">Checking...</strong>
+        </div>
+
+    </div>
+
+
+    <!-- 5. DOM EVENTS -->
+    <div class="section">
+
+        <h2>5. DOM Events</h2>
+
+        <p>These events help us understand the document lifecycle and visibility.</p>
+
+        <div class="status">
+            DOM Status: <strong id="domStatus">Waiting...</strong>
+        </div>
+
+        <div class="status">
+            Page Visibility: <strong id="visibilityStatus">Visible</strong>
+        </div>
+
+        <button id="colorBtn">Change Background Color</button>
+
+        <button id="fullscreenBtn">Toggle Fullscreen</button>
+
+        <div class="output" id="domOutput">
+            DOM event results appear here.
+        </div>
+
+    </div>
+
+
+    <!-- 6. EVENT LOG -->
+    <div class="section">
+
+        <h2>Live Event Logger</h2>
+
+        <p>All detected events will appear here.</p>
+
+        <button id="clearLog">Clear Logs</button>
+
+        <div class="event-log" id="eventLog">
+            <p>Waiting for events...</p>
+        </div>
+
+    </div>
+
+
+    <div class="spacer">
+        Scroll to experiment with the scroll event!
+    </div>
+
+</div>
+
+<script src="01_mouseevents.js"></script>
+<script src="02_KeyboardEvents.js"></script>
+<script src="03_FormsEvents.js"></script>
+<script src="04_WindowAndDOMEvents.js"></script>
+<script>
+
+// ============================================
+// COMMON EVENT LOGGER
+// ============================================
+
+const eventLog = document.getElementById("eventLog");
+
+function logEvent(message) {
+    const log = document.createElement("p");
+    log.textContent = new Date().toLocaleTimeString() + " → " + message;
+    eventLog.prepend(log);
+
+}
+
+// ============================================
+// 6. CLEAR EVENT LOG
+// ============================================
+
+document.getElementById("clearLog").addEventListener("click", function () {
+    eventLog.innerHTML = "";
+    logEvent("Logs cleared");
+});
+</script>
+
+</body>
+</html>
